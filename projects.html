@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kajal's Projects</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Tomorrow:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <style>
+      body {
+        font-family: "Tomorrow", sans-serif;
+        background: linear-gradient(-45deg, #0e704f, #1f5a3f, #0b3d2d, #145a40);
+        background-size: 400% 400%;
+        animation: gradientBG 15s ease infinite;
+        color: #f0f0f0;
+        margin: 0;
+      }
+      @keyframes gradientBG {
+        0% {
+          background-position: 0% 50%;
+        }
+        50% {
+          background-position: 100% 50%;
+        }
+        100% {
+          background-position: 0% 50%;
+        }
+      }
+      nav {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 15px 40px;
+        background: rgba(0, 0, 0, 0.4);
+        backdrop-filter: blur(10px);
+        border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+        position: sticky;
+        top: 0;
+        z-index: 10;
+      }
+      nav .left {
+        font-size: 1.8rem;
+        font-weight: 700;
+      }
+      nav ul {
+        display: flex;
+        gap: 25px;
+      }
+      nav ul li a {
+        text-decoration: none;
+        color: #e0e0e0;
+        font-weight: 600;
+      }
+      nav ul li a:hover {
+        color: #ffcc00;
+        transform: scale(1.1);
+      }
+
+      main {
+        max-width: 1000px;
+        margin: 120px auto;
+        padding: 0 20px;
+      }
+      h1 {
+        font-size: 2.5rem;
+        color: #d4af37;
+        margin-bottom: 50px;
+        text-align: center;
+      }
+
+      .project {
+        display: flex;
+        align-items: center;
+        flex-wrap: wrap;
+        margin-bottom: 60px;
+        background: rgba(0, 0, 0, 0.3);
+        border-radius: 15px;
+        padding: 20px;
+        box-shadow: 0 8px 25px rgba(0, 0, 0, 0.6);
+        backdrop-filter: blur(10px);
+        transition:
+          transform 0.3s ease,
+          box-shadow 0.3s ease;
+      }
+      .project:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 12px 30px rgba(0, 0, 0, 0.8);
+      }
+
+      .project img {
+        width: 300px;
+        max-width: 100%;
+        border-radius: 12px;
+        flex-shrink: 0;
+      }
+
+      .project-text {
+        flex: 1;
+        padding: 20px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+      }
+      .project-text h2 {
+        font-size: 1.8rem;
+        color: #ffcc00;
+        margin-bottom: 15px;
+      }
+      .project-text p {
+        font-size: 1rem;
+        color: #f0f0f0;
+        line-height: 1.5;
+        margin-bottom: 10px;
+      }
+      .project-text a {
+        color: #ffcc00;
+        text-decoration: none;
+        font-weight: 600;
+      }
+      .project-text a:hover {
+        text-decoration: underline;
+      }
+
+      /* Alternate image left/right */
+      .project:nth-child(even) {
+        flex-direction: row-reverse;
+      }
+
+      @media (max-width: 900px) {
+        .project {
+          flex-direction: column;
+          align-items: center;
+        }
+        .project img {
+          margin-bottom: 20px;
+        }
+        .project-text {
+          padding: 0;
+          text-align: center;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <div class="left">Kajal's Projects</div>
+        <div class="right">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="index.html#contact">Contact Me</a></li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <h1>My Projects</h1>
+
+      <div class="project">
+        <img src="campgroundFinder.png" alt="campground-Finder" />
+        <div class="project-text">
+          <h2>Campground Finder</h2>
+          <p>
+            Created and implemented web application providing information about
+            campgrounds. The primary function of this website is to allow the
+            users to create an account, search the campgrounds, view
+            campgrounds, share new campgrounds, find nearby campgrounds based on
+            the user’s current location, add comments and view others comments.
+          </p>
+          <a
+            href="https://github.com/CS-5394/Campground_Finder_CS5394"
+            target="_blank"
+            >Link</a
+          >
+        </div>
+      </div>
+
+      <div class="project">
+        <img src="processingTutorial.png" alt="Processing-Tutorial" />
+        <div class="project-text">
+          <h2>Processing Tutorial</h2>
+          <p>
+            Join me in this quick and easy tutorial on installing Processing and
+            coding in it. Perfect for beginners, this step-by-step guide ensures
+            you're up and running with Processing in no time. Let's dive in and
+            unleash your creativity with Processing!
+          </p>
+          <a href="https://www.youtube.com/watch?v=LZ35O5NCWPE" target="_blank"
+            >Link</a
+          >
+        </div>
+      </div>
+
+      <div class="project">
+        <img src="project1.png" alt="Web_Dev_Project_1" />
+        <div class="project-text">
+          <h2>HTML Simple Project</h2>
+          <p>Implemented a simple web project using HTML</p>
+          <a
+            href="https://github.com/16kajal7/Web_Dev_Project_1"
+            target="_blank"
+            >Link</a
+          >
+        </div>
+      </div>
+
+      <div class="project">
+        <img src="database.png" alt="Centralized Database" />
+        <div class="project-text">
+          <h2>Cloud Based Centralized Database for Public Sector Services</h2>
+          <p>
+            A cloud storage of end-user identity documents, in a centralized way
+            as a web service based on Java hibernate, s3 (AWS cloud), eclipse
+            mars2, Apache tomcat and SQLyog.
+          </p>
+          <a href="https://github.com/16kajal7" target="_blank">Link</a>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>

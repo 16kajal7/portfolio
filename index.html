@@ -1,0 +1,492 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kajal's Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Tomorrow:wght@400;600;700&family=Merriweather:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: "Tomorrow", sans-serif;
+        background: linear-gradient(-45deg, #0e704f, #1f5a3f, #0b3d2d, #145a40);
+        background-size: 400% 400%;
+        animation: gradientBG 15s ease infinite;
+        color: #f0f0f0;
+        scroll-behavior: smooth;
+      }
+      @keyframes gradientBG {
+        0% {
+          background-position: 0% 50%;
+        }
+        50% {
+          background-position: 100% 50%;
+        }
+        100% {
+          background-position: 0% 50%;
+        }
+      }
+
+      nav {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 15px 40px;
+        background: rgba(0, 0, 0, 0.4);
+        backdrop-filter: blur(10px);
+        border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+      }
+      nav .left {
+        font-size: 1.8rem;
+        font-weight: 700;
+        letter-spacing: 1px;
+      }
+      nav ul {
+        display: flex;
+        gap: 25px;
+        list-style: none;
+      }
+      nav ul li a {
+        text-decoration: none;
+        color: #e0e0e0;
+        font-weight: 600;
+        transition: 0.3s ease;
+      }
+      nav ul li a:hover {
+        color: #ffcc00;
+        transform: scale(1.1);
+      }
+
+      .firstSection {
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+        margin: 120px 40px;
+        flex-wrap: wrap;
+      }
+      .firstSection .leftSection {
+        font-size: 2.8rem;
+        max-width: 500px;
+      }
+      .firstSection .purple {
+        color: rgb(20, 14, 5);
+        font-weight: 700;
+      }
+      .rightSection img {
+        width: 100%;
+        max-width: 400px;
+        border-radius: 20px;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.7);
+        transition:
+          transform 0.3s ease,
+          box-shadow 0.3s ease;
+      }
+      .rightSection img:hover {
+        transform: scale(1.05);
+        box-shadow: 0 15px 40px rgba(0, 0, 0, 0.8);
+      }
+
+      .secondSection {
+        max-width: 90vw;
+        margin: auto;
+        text-align: center;
+        padding: 60px 0;
+      }
+      .secondSection h1 {
+        font-size: 2.5rem;
+        margin-bottom: 20px;
+        color: #d4af37;
+        position: relative;
+      }
+      .secondSection h1::after {
+        content: "";
+        display: block;
+        width: 80px;
+        height: 4px;
+        margin: 12px auto 0;
+        background: #ffcc00;
+        border-radius: 2px;
+      }
+      .secondSection p.subtitle {
+        font-size: 1.2rem;
+        margin-bottom: 40px;
+        font-style: italic;
+        color: #f5f5f5;
+        opacity: 0.85;
+      }
+
+      .box {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 25px;
+        justify-content: center;
+      }
+      .vertical {
+        flex: 1 1 280px;
+        padding: 25px;
+        border-radius: 15px;
+        background: rgba(0, 0, 0, 0.35);
+        backdrop-filter: blur(10px);
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.6);
+        transition:
+          transform 0.4s ease,
+          box-shadow 0.4s ease;
+        font-family: "Merriweather", serif;
+        position: relative;
+        overflow: hidden;
+        opacity: 0;
+        transform: translateY(40px);
+      }
+      .vertical.show {
+        opacity: 1;
+        transform: translateY(0);
+      }
+      .vertical::before {
+        content: "";
+        position: absolute;
+        top: -50%;
+        left: -50%;
+        width: 200%;
+        height: 200%;
+        background: radial-gradient(circle, rgba(255, 204, 0, 0.1), transparent 70%);
+        transform: rotate(25deg);
+      }
+      .vertical:hover {
+        transform: translateY(-10px) scale(1.02);
+        box-shadow: 0 12px 30px rgba(0, 0, 0, 0.8);
+        background: rgba(0, 0, 0, 0.55);
+      }
+      .image-top {
+        width: 60px;
+        margin-bottom: 15px;
+        display: block;
+        margin-left: auto;
+        margin-right: auto;
+      }
+      .vertical-title {
+        font-weight: 700;
+        font-size: 1.2rem;
+        margin-bottom: 12px;
+        color: #ffcc00;
+        text-align: center;
+      }
+      .vertical-desc {
+        font-size: 0.95rem;
+        color: #e8e8e8;
+        line-height: 1.6;
+        text-align: left;
+      }
+      .vertical-desc ul {
+        margin-left: 20px;
+        list-style-type: disc;
+      }
+
+      footer {
+        background: rgba(0, 0, 0, 0.7);
+        padding: 40px 20px;
+        text-align: center;
+        border-top: 1px solid rgba(255, 255, 255, 0.2);
+        box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.5);
+      }
+      footer p {
+        margin: 10px 0;
+        font-weight: 500;
+        color: #e0e0e0;
+      }
+      .social-links {
+        display: flex;
+        justify-content: center;
+        gap: 25px;
+        margin-top: 20px;
+        flex-wrap: wrap;
+      }
+      .social-links a {
+        text-decoration: none;
+        font-size: 1.2rem;
+        font-weight: 600;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        transition:
+          transform 0.3s ease,
+          color 0.3s ease,
+          text-shadow 0.3s ease;
+        color: #e0e0e0;
+      }
+      .social-links a i {
+        font-size: 1.5rem;
+      }
+      .social-links a:hover {
+        transform: scale(1.2);
+        color: #ffcc00;
+        text-shadow: 0 0 10px #ffcc00;
+      }
+
+      #backToTop {
+        display: none;
+        position: fixed;
+        bottom: 30px;
+        right: 30px;
+        background: #ffcc00;
+        color: black;
+        border: none;
+        padding: 12px 18px;
+        border-radius: 50px;
+        cursor: pointer;
+        font-size: 16px;
+        font-weight: bold;
+        transition:
+          transform 0.3s ease,
+          opacity 0.3s ease;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+      }
+      #backToTop:hover {
+        transform: scale(1.2);
+      }
+
+      @media (max-width: 1100px) {
+        .firstSection {
+          flex-direction: column;
+          gap: 40px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <div class="left">Kajal Khatri's Portfolio</div>
+        <div class="right">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="#contact">Contact me</a></li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="firstSection">
+        <div class="leftSection">
+          Hi, My name is <span class="purple">Kajal</span><br />
+          and I am a passionate <span id="element"></span>
+        </div>
+        <div class="rightSection">
+          <img src="bg_girl.jpg" alt="Profile" />
+        </div>
+      </section>
+
+      <section class="secondSection">
+        <h1>Work Experience</h1>
+        <p class="subtitle">✨ What I have done so far</p>
+        <div class="box">
+          <!-- your original work experience blocks remain unchanged -->
+          <div class="vertical">
+            <img class="image-top" src="SoftVan.png" alt="HTML Logo" />
+            <div class="vertical-title">
+              Project Intern at SoftVan Pvt Ltd, Ahmedabad, India (Jun 2016 -
+              Mar 2017)
+            </div>
+            <div class="vertical-desc">
+              <ul>
+                <li>Web development using Java</li>
+                <li>Worked with AWS S3 for storage management</li>
+                <li>Performed database handling using SQLyog</li>
+                <li>Prepared project documentation and reports</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="vertical">
+            <img
+              class="image-top"
+              src="TexasState.jpg"
+              alt="Frontend Logo"
+            />
+            <div class="vertical-title">
+              Graduate Instructional Assistant at Texas State University, CISQM
+              Department, Texas, USA (Feb 2019 - May 2021)
+            </div>
+            <div class="vertical-desc">
+              <ul>
+                <li>Assisted students with Java and JSP programming.</li>
+                <li>
+                  Graded assignments for “Enterprise System Development and
+                  Application Security”.
+                </li>
+                <li>
+                  Graded coursework for “Web Application Design and
+                  Development”.
+                </li>
+                <li>Reviewed student work involving CSS and JSP skills.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="vertical">
+            <img class="image-top" src="AWS.jpg" alt="Node.js Logo" />
+            <div class="vertical-title">
+              Software Development Engineer at Amazon Web Services, Seattle, USA
+              (Aug 2021 - April 2023)
+            </div>
+            <div class="vertical-desc">
+              <ul>
+                <li>
+                  Worked with Amazon’s “Issue Management Team” to build internal
+                  service.
+                </li>
+                <li>
+                  NAWS service development in Ticket Routing to
+                  reliably connect customers problems with issue experts. 
+                </li>
+                <li>
+                  API implementation using Java and testing using TestNG, Mockito.
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="vertical">
+            <img
+              class="image-top"
+              src="freelancing.jpg"
+              alt="Freelancer Logo"
+            />
+            <div class="vertical-title">
+              Freelancer based in Gujarat, India (2023 - Present)
+            </div>
+            <div class="vertical-desc">
+              <ul>
+                <li>
+                  Completed short-term content writing assignments for Demand
+                  Nexus
+                </li>
+                <li>
+                  Contributed as a Mixed Reality Engineer at Veeruby
+                  Technologies on project basis
+                </li>
+                <li>
+                  Assisted with administrative and operational tasks for family
+                  business
+                </li>
+                <li>
+                  Maintained and updated Excel sheets for business records
+                </li>
+                <li>Working on personal projects to sharpen skills</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="secondSection">
+        <h1>Contact Me</h1>
+        <form style="max-width: 600px; margin: auto; text-align: left">
+          <label for="name">Name</label><br />
+          <input
+            type="text"
+            id="name"
+            name="name"
+            required
+            style="width: 100%; padding: 10px; margin: 8px 0; border-radius: 8px; border: none;"
+          /><br />
+
+          <label for="email">Email</label><br />
+          <input
+            type="email"
+            id="email"
+            name="email"
+            required
+            style="width: 100%; padding: 10px; margin: 8px 0; border-radius: 8px; border: none;"
+          /><br />
+
+          <label for="message">Message</label><br />
+          <textarea
+            id="message"
+            name="message"
+            rows="5"
+            required
+            style="width: 100%; padding: 10px; margin: 8px 0; border-radius: 8px; border: none;"
+          ></textarea><br />
+
+          <button
+            type="submit"
+            style="padding: 12px 20px; background: #ffcc00; border: none; border-radius: 8px; font-weight: 700; cursor: pointer;"
+          >
+            Send
+          </button>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <p><strong>Kajal</strong> Khatri | 📞 +91-9428836936</p>
+      <div class="social-links">
+        <a href="https://github.com/16kajal7" target="_blank"
+          ><i class="fab fa-github"></i> GitHub</a>
+        <a href="https://www.youtube.com/@16kajal7" target="_blank"
+          ><i class="fab fa-youtube"></i> YouTube</a>
+        <a href="https://www.linkedin.com/in/16kajal7/" target="_blank"
+          ><i class="fab fa-linkedin"></i> LinkedIn</a>
+        <a href="https://medium.com/@16kajal7" target="_blank"
+          ><i class="fab fa-medium"></i> Medium</a>
+      </div>
+      <p>© 2025 Kajal Khatri. All rights reserved.</p>
+    </footer>
+
+    <button id="backToTop">↑</button>
+
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+    <script>
+      var typed = new Typed("#element", {
+        strings: ["Web Developer", "Web Designer", "Freelancer", "Blogger", "Content Writer"],
+        typeSpeed: 50,
+        backSpeed: 30,
+        loop: true,
+      });
+
+      const backToTop = document.getElementById("backToTop");
+      window.onscroll = function () {
+        if (document.body.scrollTop > 200 || document.documentElement.scrollTop > 200) {
+          backToTop.style.display = "block";
+        } else {
+          backToTop.style.display = "none";
+        }
+      };
+      backToTop.addEventListener("click", () => {
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      });
+
+      // Scroll animation for experience cards
+      const cards = document.querySelectorAll(".vertical");
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("show");
+          }
+        });
+      }, { threshold: 0.2 });
+      cards.forEach((card) => observer.observe(card));
+    </script>
+  </body>
+</html>

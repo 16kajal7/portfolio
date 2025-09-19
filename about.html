@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About Kajal</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Tomorrow:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <style>
+      body {
+        font-family: "Tomorrow", sans-serif;
+        background: linear-gradient(-45deg, #0e704f, #1f5a3f, #0b3d2d, #145a40);
+        background-size: 400% 400%;
+        animation: gradientBG 15s ease infinite;
+        color: #f0f0f0;
+        margin: 0;
+      }
+      @keyframes gradientBG {
+        0% {
+          background-position: 0% 50%;
+        }
+        50% {
+          background-position: 100% 50%;
+        }
+        100% {
+          background-position: 0% 50%;
+        }
+      }
+      nav {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 15px 40px;
+        background: rgba(0, 0, 0, 0.4);
+        backdrop-filter: blur(10px);
+        border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+        position: sticky;
+        top: 0;
+        z-index: 10;
+      }
+      nav .left {
+        font-size: 1.8rem;
+        font-weight: 700;
+      }
+      nav ul {
+        display: flex;
+        gap: 25px;
+      }
+      nav ul li a {
+        text-decoration: none;
+        color: #e0e0e0;
+        font-weight: 600;
+      }
+      nav ul li a:hover {
+        color: #ffcc00;
+        transform: scale(1.1);
+      }
+
+      main {
+        max-width: 900px;
+        margin: 120px auto;
+        padding: 0 20px;
+      }
+      h1 {
+        font-size: 2.5rem;
+        color: #d4af37;
+        margin-bottom: 30px;
+        text-align: center;
+      }
+      p {
+        font-size: 1.1rem;
+        line-height: 1.6;
+        color: #f0f0f0;
+        margin-bottom: 20px;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <div class="left">About Kajal</div>
+        <div class="right">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="index.html#contact">Contact Me</a></li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <h1>About Me</h1>
+      <p>
+        Hi, I'm <strong>Kajal Khatri</strong> based out of Gandhinagar, Gujarat
+        in India and I'm a freelancer. I do web development and designing. I
+        also like content writing and proofreading.
+      </p>
+
+      <p>
+        I have done Bachelor of Engineering in Information Technology from Saffrony Institute of Technology in Mehsana, Gujarat. I have
+        International Exposure Experience during my bachelors at Laurentian
+        University, Sudbury, Canada. I also hold a Master's in Computer Science
+        degree from Texas State University, Texas, USA. As of now, I am enjoying being
+        a Freelancer and exploring other career options.
+      </p>
+
+      <p>
+        Apart from work, I like listening to Punjabi songs, dancing, and going
+        for long walks.
+      </p>
+      <p>
+        I am always open to exciting freelancing opportunities and collaborations. Feel free to contact me!
+      </p>
+    </main>
+  </body>
+</html>
